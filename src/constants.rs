@@ -53,5 +53,5 @@ pub const MAX_AVATAR_BYTES: usize = 200 * 1024;
 pub const MAX_PAYLOAD: u32 = 51 * 1024 * 1024; // 50 MB + meta-data
 
 // File names
-pub const DB_FILE: &str = "mediator.db";
-pub const KEY_FILE: &str = "mediator.key";
+pub const DB_FILE: &str = "/var/lib/mimir-mediator/mediator.db";
+pub const KEY_FILE: &str = "/var/lib/mimir-mediator/mediator.key";
